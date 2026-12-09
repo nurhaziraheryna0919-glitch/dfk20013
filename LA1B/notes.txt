@@ -1,0 +1,22 @@
+LA1B NOTES - My development environment
+Name / class: HAZIRAH / DIT1H (LA1B)
+
+1. Software and its purpose
+VS Code : Untuk tulis dan edit code HTML, CSS dan PHP
+Live Server (extension) : Untuk preview page HTML terus kat browser, auto refresh
+Browser + DevTools : Untuk tengok page dan check Network, block/unblock file
+XAMPP (Apache) : Untuk jalankan server Apache supaya file PHP boleh jalan
+Bootstrap CSS + JS : Untuk bagi page nampak cantik, ada warna, button dan layout
+Bootstrap Icons : Untuk tunjuk icon-icon kecil kat page
+
+2. Live Server vs Apache (XAMPP)
+Live Server address : http://127.0.0.1:5500/index.html
+Apache address : http://localhost:8080/DFK20013/LA1B/
+masa.php on Apache : JALAN, keluar tarikh, masa dan versi PHP
+masa.php on Live Server : TAK JALAN, sebab Live Server tak boleh run PHP
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : Jadi hodoh / plain, takde warna biru, button jadi biasa je
+Local css/bootstrap.min.css, my page looked : Saya skip Step 9-10, tapi sepatutnya page akan nampak sama macam CDN, cantik dan ada warna
+One good point of a CDN : Cepat dan tak payah download, terus guna dari internet
+One good point of a local copy : Boleh jalan walaupun takde internet
