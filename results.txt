@@ -1,0 +1,19 @@
+LAIC RESULTS - Plain HTML vs Bootstrap
+Name / class: HAZIRAH/DIT2H
+
+Part | What changed with Bootstrap
+Buttons | Butang jadi warna biru dan kelabu, nampak macam butang betul. Plain punya butang kelabu je, takde warna.
+Card | Kad ada border, warna hijau kat header, dan butang biru. Plain punya teks je berselerak.
+Table | Jadual ada warna header biru, baris berselang, dan border kemas. Plain punya jadual kosong je.
+Grid | Kad susun 3 sebelah-menyebelah kat laptop, kat phone susun ke bawah satu-satu. Plain punya susun ke bawah je dan takde kad.
+Navbar | Menu jadi bar biru, kat phone jadi hamburger. Plain punya link je berselerak.
+Alert | Alert jadi kuning, tulisan tebal, ada butang X. Plain punya kotak kosong je.
+Modal | Tekan butang, pop-up keluar tengah skrin, latar belakang jadi gelap. Plain punya teks terus nampak.
+
+At phone width (375 px):
+- Plain blocks: Semua susun ke bawah, teks panjang, link berselerak, susah tekan.
+- Bootstrap blocks: Kad susun ke bawah jugak tapi kemas ada border, menu jadi hamburger, butang senang tekan.
+
+Parts that needed Bootstrap JavaScript (or data-bs-*): Navbar hamburger, Alert tutup, Modal pop-up
+
+Which classes made the biggest difference: btn, btn-primary, btn-secondary, container, row, col-md-4, card, card-body, table, table-striped, navbar, navbar-expand-lg, navbar-toggler, collapse, navbar-nav, nav-link, alert, alert-warning, btn-close, modal, modal-dialog, modal-content, modal-header, modal-body, modal-footer
